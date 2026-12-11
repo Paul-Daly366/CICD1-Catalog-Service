@@ -28,3 +28,6 @@ Wk5: JPQL/JPA
 Final db<>fiddle session: https://dbfiddle.uk/kawdX-9t
 
 Lab 7 - Docker
+
+
+## Lab 9 Reflection Questions
