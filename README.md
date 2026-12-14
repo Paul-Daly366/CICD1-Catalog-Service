@@ -38,4 +38,4 @@ Lab 7 - Docker
 * If a category is invalid, the product should not be saved into the repository. If it does, the code is not working as intended. Verifying this save() never happens helps validate our code is working properly, if save() was called, then the code attempted to save the product anyway.
 * No, these tests would not detect faulty repository logic. A test designed for the repository class would be needed to verify this behavior.
 
-The pull request failed as the tests failed, this is due to the tests not being coded right, and pushed to this branch. Unfortunately I do not have time to fix these tests. It was interesting to see the effects of the tests failing however.
+The pull request failed as the tests failed, this is due to the tests not being coded right when they were pushed to this branch. Unfortunately I do not have time to fix these tests before submitting. It was interesting to see the effects of the tests failing however.
