@@ -6,6 +6,7 @@ import com.example.cicd1_catalog_service.service.ProductService;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+import java.math.BigDecimal;
 import java.util.List;
 
 @RestController
@@ -37,7 +38,7 @@ public class ProductController {
 
     // Controller method for JPQL query
     @GetMapping("/min-price")
-    public List<Product> getByMinPrice(@RequestParam double minPrice){
+    public List<Product> getByMinPrice(@RequestParam BigDecimal minPrice){
         return productService.getByMinPrice(minPrice);
     }
 
